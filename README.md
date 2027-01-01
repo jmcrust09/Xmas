@@ -20,9 +20,12 @@ texts above stay easy to edit.
 
 ## Editing
 
-- Dedications: replace the Lorem Ipsum paragraphs (look for `[EDIT HERE: ...]`)
-- Photos: replace the dummyimage.com URLs with your own image files,
-  e.g. `santa.jpg`, and update the captions under them
+- Dedications: each card has `[WRITE HERE: ...]` placeholders for the text
+  and `[Write a caption for this photo]` under the photo. Just replace them.
+- Photos: put each image in the `img/` folder with the name the card
+  already expects: `bruce.jpeg`, `angel.jpeg`, `van.jpeg`, `mar.jpeg`,
+  `steffy.jpeg`, `sofi.jpeg`, `cesar.jpeg`, `felix.jpeg`, `fer.jpeg`,
+  `rodri.jpeg`, `chuy.jpeg`, `lalo.jpeg`
 
 ## Publishing on GitHub Pages
 
